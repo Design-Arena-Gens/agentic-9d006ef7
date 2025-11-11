@@ -1,0 +1,9 @@
+[
+  { "id": "H1", "arrivalTime": 0,   "burstTime": 120,  "priority": 2, "processType": "CPU", "memoryMB": 256,  "actualBurstTime": 120 },
+  { "id": "H2", "arrivalTime": 50,  "burstTime": 80,   "priority": 1, "processType": "IO",  "memoryMB": 512,  "actualBurstTime": 90 },
+  { "id": "H3", "arrivalTime": 110, "burstTime": 200,  "priority": 3, "processType": "CPU", "memoryMB": 1024, "actualBurstTime": 220 },
+  { "id": "H4", "arrivalTime": 180, "burstTime": 60,   "priority": 2, "processType": "IO",  "memoryMB": 128,  "actualBurstTime": 70 },
+  { "id": "H5", "arrivalTime": 240, "burstTime": 150,  "priority": 4, "processType": "CPU", "memoryMB": 2048, "actualBurstTime": 160 },
+  { "id": "H6", "arrivalTime": 310, "burstTime": 30,   "priority": 1, "processType": "IO",  "memoryMB": 64,   "actualBurstTime": 40 },
+  { "id": "H7", "arrivalTime": 360, "burstTime": 300,  "priority": 5, "processType": "CPU", "memoryMB": 4096, "actualBurstTime": 320 }
+]
